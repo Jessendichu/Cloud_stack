@@ -1,0 +1,5 @@
+{
+  "name": "CLOUD STACK",
+  "description": "An intelligent file hosting management system that uses Gemini to automatically generate summaries for your text-based files. Upload, manage, and get insights from your documents with ease.",
+  "requestFramePermissions": []
+}
